@@ -136,7 +136,8 @@ fun functionDestinationSections(): List<Pair<String, List<FunctionDestination>>>
             FunctionDestination(Icons.Filled.WifiOff, "WI-FI Attacks", netHubDesc, "other/network_diagnostic_hub", OtherSections.OTHER),
             FunctionDestination(Icons.Default.Cast, tvCastTitle, tvCastDesc, "other/smarttv_cast", OtherSections.OTHER),
             FunctionDestination(Icons.Default.Router, lanTitle, lanDesc, "other/lan_scanner", OtherSections.OTHER),
-            FunctionDestination(
+
+FunctionDestination(Icons.Default.Extension, stringResource(R.string.spectrum_analyzer_title), stringResource(R.string.spectrum_analyzer_desc), "other/spectrum_analyzer", OtherSections.OTHER)q            FunctionDestination(
                 Icons.Default.Extension,
                 pluginsTitle,
                 pluginsDesc,
@@ -161,3 +162,4 @@ fun openFunctionDestination(destination: FunctionDestination, navController: Nav
         navController.navigate(destination.route)
     }
 }
+

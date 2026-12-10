@@ -1160,4 +1160,6 @@ The authors and contributors accept no responsibility for misuse. By continuing 
     <string name="ir_pack_download">Download database (12 MB)</string>
     <string name="ir_pack_failed">Download failed: %1$s</string>
     <string name="plugin_manager_short_desc">Install and manage modules (.dolphyplugin)</string>
+    <string name="spectrum_analyzer_title">Spectrum Analyzer</string>
+    <string name="spectrum_analyzer_desc">Live 2.4 GHz band activity</string>
 </resources>
