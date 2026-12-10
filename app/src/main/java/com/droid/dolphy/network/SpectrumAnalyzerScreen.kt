@@ -1,4 +1,4 @@
-package com.droid.dolphy.com.droid.dolphy.network
+package com.droid.dolphy.network
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

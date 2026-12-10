@@ -64,6 +64,8 @@ fun functionDestinationSections(): List<Pair<String, List<FunctionDestination>>>
     val cardDbDesc = stringResource(R.string.card_db_desc)
     val aiTitle = stringResource(R.string.ai_title)
     val aiDesc = stringResource(R.string.ai_intro)
+        val spectrumTitle = stringResource(R.string.spectrum_analyzer_title)
+        val spectrumDesc = stringResource(R.string.spectrum_analyzer_desc)
     val bleSpamTitle = stringResource(R.string.ble_spam_title)
     val bleSpamDesc = stringResource(R.string.ble_spam_desc)
     val pluginsTitle = stringResource(R.string.plugin_manager_title)
@@ -137,7 +139,8 @@ fun functionDestinationSections(): List<Pair<String, List<FunctionDestination>>>
             FunctionDestination(Icons.Default.Cast, tvCastTitle, tvCastDesc, "other/smarttv_cast", OtherSections.OTHER),
             FunctionDestination(Icons.Default.Router, lanTitle, lanDesc, "other/lan_scanner", OtherSections.OTHER),
 
-FunctionDestination(Icons.Default.Extension, stringResource(R.string.spectrum_analyzer_title), stringResource(R.string.spectrum_analyzer_desc), "other/spectrum_analyzer", OtherSections.OTHER)q            FunctionDestination(
+            FunctionDestination(Icons.Default.Extension, spectrumTitle, spectrumDesc, "other/spectrum_analyzer", OtherSections.OTHER),
+            FunctionDestination(
                 Icons.Default.Extension,
                 pluginsTitle,
                 pluginsDesc,
