@@ -27,6 +27,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.compose.animation.*
+import com.droid.dolphy.network.SpectrumAnalyzerScreen
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -1339,6 +1340,8 @@ fun MainScaffold(
             }
             composable("audio_scanner") { AudioScannerScreen(screenNavController) }
             composable("other/audio_scanner") { AudioScannerScreen(screenNavController) }
+
+composable("other/spectrum_analyzer") { SpectrumAnalyzerScreen(screenNavController) }
             composable("other/scooter_hack") {
                 com.droid.dolphy.scooter.ScooterHackScreen(screenNavController)
             }
